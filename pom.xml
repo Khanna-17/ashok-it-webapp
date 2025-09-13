@@ -1,13 +1,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-4.0.0.xsd"> <!-- Error: wrong schema location -->
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>in.ashokit</groupId>
-  <artifactId></artifactId> <!-- Error: artifactId is empty -->
+  <artifactId>web-app</artifactId>
   <packaging>war</packaging>
   <version>3.0-RELEASE</version>
   <name>01-maven-web-app</name>
-  <url>htp://maven.apache.org</url> <!-- Error: wrong URL format -->
- 
+  <url>https://maven.apache.org</url>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
@@ -17,10 +16,9 @@
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-core</artifactId>
-      <!-- Error: missing version -->
+      <version>5.3.30</version>
     </dependency>
   </dependencies>
-  
   <build>
     <finalName>maven-web-app</finalName>
     <plugins>
@@ -30,7 +28,7 @@
         <version>3.8.1</version>
         <configuration>
           <source>1.8</source>
-          <target>1.7</target> <!-- Error: source and target mismatch -->
+          <target>1.8</target>
         </configuration>
       </plugin>
     </plugins>
